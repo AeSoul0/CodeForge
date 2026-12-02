@@ -404,7 +404,13 @@ const durations = experiences.map((exp) =>
         border-radius: 9999px;
         overflow: hidden;
 
-        background: transparent !important;
+        /*
+         * Uploaded logos come in any shape (square, portrait, landscape)
+         * and are usually drawn for a light background. A white circular
+         * badge gives every logo the same frame, whatever its own
+         * background or aspect ratio.
+         */
+        background: #ffffff !important;
     }
 
 
@@ -414,15 +420,21 @@ const durations = experiences.map((exp) =>
         width: 100%;
         height: 100%;
 
-        object-fit: cover;
+        /*
+         * "contain" shows the whole logo instead of cropping it to a
+         * centred square: a tall logo such as ALTEN (120x202, with the
+         * wordmark at the bottom) is no longer cut off. The padding
+         * keeps the 92px content box inside the 116px circle, so the
+         * corners of a portrait or landscape logo stay visible.
+         */
+        object-fit: contain;
+        object-position: center;
 
         border: none !important;
         outline: none !important;
         box-shadow: none !important;
 
-        border-radius: 9999px;
-
-        padding: 10px;
+        padding: 12px;
 
         background: transparent !important;
 
@@ -436,7 +448,6 @@ const durations = experiences.map((exp) =>
         border: none !important;
         outline: none !important;
         box-shadow: none !important;
-        background: transparent !important;
     }
 
 
