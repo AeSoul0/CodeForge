@@ -5,7 +5,10 @@
     "node": "24.x"
   },
   "overrides": {
-    "path-to-regexp": "6.3.0"
+    "path-to-regexp": "6.3.0",
+    "@fastify/static": {
+      "glob": "^14.0.7"
+    }
   },
   "description": "CodeForge backend API with Fastify and MongoDB",
   "main": "dist/index.js",
