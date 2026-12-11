@@ -1,0 +1,148 @@
+---
+/**
+ * @file src/pages/privacy.astro
+ * @description Privacy notice (GDPR Art. 13) for the site: what is and is
+ * not collected, server logs, cookies, third parties, and the rights of
+ * the data subject. Bilingual: Italian first, English below.
+ */
+
+import Layout from "../layouts/Layout.astro";
+import "../styles/global.css";
+---
+
+<Layout
+    title="Privacy | ÆSoul"
+    description="Informativa sulla privacy del sito aesoul0.com: dati raccolti, log del server, cookie e diritti dell'interessato. / Privacy notice for aesoul0.com."
+>
+    <main class="relative z-10 mx-auto w-full max-w-3xl px-6 py-24">
+        <h1 class="text-4xl sm:text-5xl font-black tracking-tight text-white mb-3">
+            Informativa sulla <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">privacy</span>
+        </h1>
+        <p class="text-slate-500 text-sm mb-12">Ultimo aggiornamento: dicembre 2026 · Last updated: December 2026</p>
+
+        <!-- ===================== ITALIANO ===================== -->
+        <section class="space-y-8 text-slate-300 leading-relaxed">
+            <div>
+                <h2 class="text-xl font-bold text-white mb-3">Titolare del trattamento</h2>
+                <p>
+                    Samuele Arabia (&laquo;ÆSoul&raquo;) — contattabile all'indirizzo
+                    <a href="mailto:samuelearabia10@gmail.com" class="text-cyan-400 hover:text-cyan-300">samuelearabia10@gmail.com</a>.
+                </p>
+            </div>
+
+            <div>
+                <h2 class="text-xl font-bold text-white mb-3">Dati raccolti dal sito</h2>
+                <p>
+                    Questo sito <strong class="text-white">non raccoglie dati personali dei visitatori</strong>: non ci sono
+                    form di contatto, newsletter, commenti, account per i visitatori, analytics o tracciamenti di terze parti.
+                    Le uniche funzionalità autenticate (creazione e modifica dei contenuti) sono riservate al titolare.
+                </p>
+            </div>
+
+            <div>
+                <h2 class="text-xl font-bold text-white mb-3">Log del server</h2>
+                <p>
+                    Come ogni servizio online, l'infrastruttura che ospita il sito registra log tecnici
+                    (indirizzo IP, user-agent, data e ora delle richieste) necessari a sicurezza e funzionamento.
+                    Questi log sono trattati dal titolare sulla base del legittimo interesse (Art. 6.1.f GDPR)
+                    e conservati per un periodo breve e proporzionato, secondo la configurazione
+                    del provider di hosting.
+                </p>
+            </div>
+
+            <div>
+                <h2 class="text-xl font-bold text-white mb-3">Cookie</h2>
+                <p>
+                    Il sito <strong class="text-white">non usa cookie di profilazione né di terze parti</strong>, quindi
+                    non richiede banner di consenso. L'unico cookie presente è un cookie tecnico di autenticazione,
+                    impostato solo dopo l'accesso all'area amministrativa riservata al titolare
+                    (HttpOnly, Secure, SameSite).
+                </p>
+            </div>
+
+            <div>
+                <h2 class="text-xl font-bold text-white mb-3">Servizi di terze parti</h2>
+                <p>
+                    Il sito è pubblicato tramite provider di hosting e distribuzione standard; nessun servizio
+                    di terze parti riceve dati dei visitatori per conto di questo sito. I link esterni
+                    (LinkedIn, GitHub, WhatsApp, email) portano a piattaforme terze le cui informative
+                    sono disciplinate dai rispettivi gestori.
+                </p>
+            </div>
+
+            <div>
+                <h2 class="text-xl font-bold text-white mb-3">Diritti dell'interessato</h2>
+                <p>
+                    Ai sensi del Regolamento (UE) 2016/679 (GDPR) è possibile esercitare in ogni momento i diritti
+                    di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nonché proporre
+                    reclamo al Garante per la protezione dei dati personali, scrivendo all'indirizzo email del titolare.
+                </p>
+            </div>
+        </section>
+
+        <hr class="border-white/5 my-14" />
+
+        <!-- ===================== ENGLISH ===================== -->
+        <section class="space-y-8 text-slate-300 leading-relaxed">
+            <h2 class="text-2xl font-black tracking-tight text-white">
+                Privacy <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">notice</span>
+            </h2>
+
+            <div>
+                <h3 class="text-lg font-bold text-white mb-2">Data controller</h3>
+                <p>
+                    Samuele Arabia (&laquo;ÆSoul&raquo;) — reachable at
+                    <a href="mailto:samuelearabia10@gmail.com" class="text-cyan-400 hover:text-cyan-300">samuelearabia10@gmail.com</a>.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-white mb-2">Data collected by this site</h3>
+                <p>
+                    This site <strong class="text-white">does not collect personal data from visitors</strong>: there are no
+                    contact forms, newsletters, comments, visitor accounts, analytics or third-party tracking.
+                    The only authenticated features (creating and editing content) are reserved for the owner.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-white mb-2">Server logs</h3>
+                <p>
+                    Like every online service, the infrastructure hosting this site keeps technical logs
+                    (IP address, user agent, request date and time) needed for security and operation.
+                    They are processed by the controller under legitimate interest (Art. 6.1.f GDPR)
+                    and kept for a short, proportionate period, according to the hosting
+                    provider's configuration.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-white mb-2">Cookies</h3>
+                <p>
+                    The site <strong class="text-white">uses no profiling or third-party cookies</strong>, so no consent
+                    banner is required. The only cookie is a technical authentication cookie, set only
+                    after signing in to the administrative area reserved for the owner
+                    (HttpOnly, Secure, SameSite).
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-white mb-2">Third parties</h3>
+                <p>
+                    The site is published through standard hosting and delivery providers; no third-party
+                    service receives visitor data on this site's behalf. External links (LinkedIn, GitHub,
+                    WhatsApp, email) lead to third-party platforms governed by their own notices.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-white mb-2">Your rights</h3>
+                <p>
+                    Under Regulation (EU) 2016/679 (GDPR) you may exercise at any time the rights of access,
+                    rectification, erasure, restriction, portability and objection, and lodge a complaint
+                    with your local supervisory authority, by writing to the controller's email address.
+                </p>
+            </div>
+        </section>
+    </main>
+</Layout>
